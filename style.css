@@ -339,3 +339,8 @@ pre {
 /* header, nav, main, footer {
     background-color: #d6ccc2;
 } */
+ul.pubs .abstract {
+	font-size: 0.88em;
+	line-height: 1.45;
+	color: #444;
+}
